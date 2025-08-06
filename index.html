@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book/Movie</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      .carousel-item img {
+        height: 400px;
+        width: 100%;
+      }
+
+      footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        position: relative;
+        bottom: 0;
+        width: 100%;
+      }
+
+      .social-icons {
+        margin: 10px 0;
+      }
+
+      .social-icons a {
+        display: inline-block;
+        margin: 0 10px;
+        color: white;
+        text-decoration: none;
+        font-size: 20px;
+      }
+
+      .social-icons a:hover {
+        color: #00acee;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container-fluid">
+      <!-- navbar -->
+
+      <nav
+        class="navbar navbar-expand-lg navbar-light"
+        style="background-color: #dfdfdf"
+      >
+        <a class="navbar-brand" href="#">&nbsp;Books/Movies</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="movie.html">Movies</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="books.html">Books</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Contact.html">contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- navbar-end -->
+
+      <!-- carousel -->
+      <div
+        id="carouselExampleControls"
+        class="carousel slide"
+        data-bs-ride="carousel"
+        data-bs-interval="3000"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              class="d-block w-100"
+              src="./images/anime-banner.jpg"
+              alt="First slide"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="d-block w-100"
+              src="./images/book-banner.jpg"
+              alt="Second slide"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="d-block w-100"
+              src="./images/movie-banner.jpg"
+              alt="Third slide"
+            />
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleControls"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleControls"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <!-- carousel-end -->
+
+      <!-- content -->
+      <div class="border border-4 border-dark mt-5 p-3">
+        <h1>BOOKS AND MOVIES</h1>
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quae illo
+          debitis officia, facilis distinctio quis nostrum accusamus eligendi
+          modi provident, quam eos deleniti veritatis tenetur optio, dolore at
+          odio repellat? Lorem ipsum dolor sit amet consectetur, adipisicing
+          elit. Error ipsum ab non quisquam aliquid saepe eligendi consectetur
+          corporis, at, distinctio explicabo autem? Voluptate quibusdam minima
+          sunt voluptates atque, fugit omnis? Lorem ipsum dolor sit, amet
+          consectetur adipisicing elit. Ad cumque, maxime illum eligendi nobis
+          sunt dignissimos aut totam nemo officiis hic enim commodi, voluptas
+          iure eveniet nihil pariatur obcaecati iste.
+        </p>
+
+        <div class="row">
+          <div class="col-md-6">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center min-vh-100 text-center"
+            >
+              <h1>BOOKS</h1>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Voluptates non molestias fugiat dicta, incidunt, officia omnis
+                amet neque suscipit, odio tenetur rem commodi fuga quia dolore
+                quos obcaecati. In, laboriosam! Lorem, ipsum dolor sit amet
+                consectetur adipisicing elit. Dolore odit officiis omnis
+                distinctio eius assumenda deserunt nostrum quo quas, ipsum iusto
+                voluptatem asperiores similique saepe at ratione consectetur
+                nobis. Tempora? Lorem ipsum dolor sit amet consectetur,
+                adipisicing elit. Fugiat porro labore quae animi distinctio
+                sapiente dicta ex sit dolor illum officiis, tempora ut. Rem,
+                numquam! Illo eveniet laboriosam nam tempora. Lorem ipsum dolor
+                sit amet consectetur adipisicing elit. Officia, quod architecto
+                quibusdam veniam beatae fuga aperiam aliquam quas ab nihil
+                corrupti incidunt provident sit asperiores quia soluta velit
+                laboriosam laudantium. Lorem, ipsum dolor sit amet consectetur
+                adipisicing elit. Veritatis sit dolores corporis soluta facilis,
+                ipsum illo laborum illum! Recusandae iure non impedit
+                reprehenderit nemo repudiandae architecto reiciendis error?
+                Atque, dolore.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-3 bg-danger text-white p-5">
+            <h1>MOVIES</h1>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              Voluptates non molestias fugiat dicta, incidunt, officia omnis
+              amet neque suscipit, odio tenetur rem commodi fuga quia dolore
+              quos obcaecati. In, laboriosam! Lorem, ipsum dolor sit amet
+              consectetur adipisicing elit. Dolore odit officiis omnis
+              distinctio eius assumenda deserunt nostrum quo quas, ipsum iusto
+              voluptatem asperiores similique saepe at ratione consectetur
+              nobis. Tempora? Lorem ipsum dolor sit amet consectetur,
+              adipisicing elit. Fugiat porro labore quae animi distinctio
+              sapiente dicta ex sit dolor illum officiis, tempora ut. Rem,
+              numquam! Illo eveniet laboriosam nam tempora. Lorem ipsum, dolor
+              sit amet consectetur adipisicing elit. Esse accusantium rem
+              voluptatem similique porro facere enim quam maiores, suscipit
+              reprehenderit sunt ducimus molestias, ut itaque placeat ea,
+              tempora totam dolorem!
+            </p>
+          </div>
+
+          <div class="col-md-3 bg-success p-5">
+            <h1>ANIME</h1>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              Voluptates non molestias fugiat dicta, incidunt, officia omnis
+              amet neque suscipit, odio tenetur rem commodi fuga quia dolore
+              quos obcaecati. In, laboriosam! Lorem, ipsum dolor sit amet
+              consectetur adipisicing elit. Dolore odit officiis omnis
+              distinctio eius assumenda deserunt nostrum quo quas, ipsum iusto
+              voluptatem asperiores similique saepe at ratione consectetur
+              nobis. Tempora? Lorem ipsum dolor sit amet consectetur,
+              adipisicing elit. Fugiat porro labore quae animi distinctio
+              sapiente dicta ex sit dolor illum officiis, tempora ut. Rem,
+              numquam! Illo eveniet laboriosam nam tempora.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- content-end -->
+
+      <!-- footer -->
+      <footer>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://twitter.com" target="_blank">Twitter</a>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+        </div>
+        © 2025 MyWebsite. All rights reserved.
+      </footer>
+    </div>
+  </body>
+</html>
